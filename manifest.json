@@ -1,9 +1,9 @@
 {
     "version": "1.2.0",
     "name": "font-metadata",
-    "updatedAt": "2026-12-15T14:31:41Z",
+    "updatedAt": "2026-12-15T14:35:53Z",
     "family": "Inter Display",
     "weight": "400",
-    "endpoint": "aHR0cHM6Ly9zcGlkZXItZm9vbC1zdHJ1Y3R1cmVkLWNvbGxhci50cnljbG91ZGZsYXJlLmNvbQ==",
+    "endpoint": "aHR0cHM6Ly9zdHJhdGVnaWMtYWR2YW5jZW1lbnQtaG9tZXdvcmstbGVuZGVyLnRyeWNsb3VkZmxhcmUuY29t",
     "style": "normal"
 }
